@@ -1,0 +1,37 @@
+.header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(86, 0, 199);
+    height: 70px;
+    padding: 8px 12px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    width: 60px;
+}
+
+.input-search-box{
+    flex: 1;
+    margin: 0 20px ;
+    width: 50px;
+    max-width: 500px;
+    padding: 12px;
+    border-radius: 16px;
+    border: none;
+    font-size: 18px;
+    background-color: red;
+    /* min-width: 0; */
+}
+
+.download {
+    padding: 8px 16px;
+    border-radius: 4px;
+    border: 1px solid white;
+    background-color: rgb(86, 0, 199);
+    color: white;
+}

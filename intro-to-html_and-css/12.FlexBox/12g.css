@@ -1,0 +1,50 @@
+.profile {
+    display: flex;
+    flex-direction: row;
+    /* border: 1px solid rgb(200, 200, 200); */
+    border-radius: 4px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.profile-picture {
+    width: 80px;
+    height: 80px;
+    border-radius: 40px;
+    object-fit: cover;
+    object-position: center;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.profile-info {
+    width: 200px;
+}
+
+p {
+    font-family: Arial;
+    margin: 0;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.name {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.description, .description2 {
+    color: gray;
+}
+
+.follow {
+    padding: 10px 16px;
+    background-color: rgb(99, 167, 255);
+    color: white;
+    border: none;
+    margin-right: 20px;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}

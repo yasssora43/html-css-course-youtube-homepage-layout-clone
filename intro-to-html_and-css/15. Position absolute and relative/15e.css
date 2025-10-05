@@ -1,0 +1,32 @@
+.body {
+    height: 3000px;
+}
+
+.container {
+    position: relative;
+    width: 300px;
+    height: 350px;
+    text-align: center;
+    padding-top: 20px;
+    box-shadow: 0 0 3px;
+    margin: 40px;
+}
+
+img {
+    width: 300px;
+    height: 330px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.price {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    background-color: black;
+    color: white;
+    padding: 4px 6px;
+    font-family: Roboto, Arial;
+    font-size: 20px;
+    /* font-weight: bold; */
+}

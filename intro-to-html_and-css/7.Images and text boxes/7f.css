@@ -1,0 +1,39 @@
+* {
+    box-sizing: border-box;
+}
+
+.input-label {
+    font-size: 18px;   
+    color: rgb(80, 80, 80);
+    margin-top: 0;
+    margin-bottom: 8px;
+    width: 470px;
+}
+
+input {
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-right: 12px;
+    padding-left: 12px;
+    border-style: solid;
+    border-width: 2px;
+    width: 470px;
+    border-radius: 4px;
+}
+
+.policies {
+    width: 470px;
+    color: rgb(80, 80, 80);
+}
+
+.join {
+    width: 470px;
+    background-color: blue;
+    color: white;
+    border: none;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 30px;
+}

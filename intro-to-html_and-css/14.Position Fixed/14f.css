@@ -1,0 +1,47 @@
+.sidebar1 {
+    align-items: center;
+    background-color: rgb(40, 40, 40);
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 85px;
+    padding-top: 30px;
+}
+
+.sidebar1 img {
+
+    display: block;
+    width: 60px;
+    height: 60px;
+    border-radius: 30px;
+    margin-bottom: 16px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.sidebar2 {
+    background-color: rgb(86, 85, 85);
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left:85px;
+    width:140px;
+    padding: 20px;
+    color: rgb(220, 220, 220);
+}
+
+.info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.info p {
+    color: white;
+}
+
+.ch {
+    font-size: 18px;
+    margin-bottom: 20px;
+}

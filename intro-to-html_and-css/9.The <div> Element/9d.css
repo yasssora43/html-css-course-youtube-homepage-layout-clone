@@ -1,0 +1,16 @@
+.card {
+    background-color: rgb(49, 49, 49);
+    width: 340px;
+    padding: 20px;
+}
+
+.first-p {
+    color: white;
+    margin: 0;
+    font-size: 30px;
+}
+
+.second-p {
+    color: rgb(187, 187, 187);
+
+}
